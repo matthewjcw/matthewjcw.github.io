@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <title>Personal Website</title>
+    <link rel="stylesheet" href="galleryStyles.css" type="text/css">
+  </head>
+  <body>
+    <nav>
+      <a href="resume.html">Back to Matt's Page</a>
+      <a href="sam.html">Learn About Sam!</a>
+      <a href="ellie.html">Learn About Ellie!</a>
+      <a href="author.html">About the Author</a>
+
+    </nav>
+    <header id="title">Matt's Website</header>
+    <h2 id="header">Photo Gallery</h2>
+    <main id="body">
+      <img src="ellie.jpeg" alt="Sorry, the picture of ellie is either loading or not working!">
+      <img src="sam.jpeg" alt="Sorry, the picture of ellie is either loading or not working!">
+      <img src="scaredEllie.JPEG" alt="Sorry, the picture of ellie is either loading or not working!">
+      <img src="babysam.jpeg" alt="Sorry, the picture of sam is either loading or not working!">
+      <img src="babyellie.jpeg" alt="Sorry, the picture of ellie is either loading or not working!">
+      <img src="bothcats.jpeg" alt="Sorry, the picture of my cats is either loading or not working!">
+    </main>
+    <script>
+      document.addEventListener("DOMContentLoaded", function(){
+    
+        var my_title = document.getElementById("title");
+        my_title.style.color = "black";
+
+        var my_header = document.getElementById("header");
+        my_header.style.color = "black";
+
+        var my_p = "<p> They're so cute! </p>";
+        var my_div = document.getElementById("body");
+        my_div.innerHTML += my_p;
+      })
+    </script>
+  </body>
+</html>
