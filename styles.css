@@ -3,21 +3,22 @@ body{
   background-color: lightblue;
 }
 
-header{
-  font-weight: bolder;
-  font-size: 2rem;
-}
-
 h2{
   color: purple;
+  transition: color 2s ease;
+}
+
+h2:hover{
+  color: red;
 }
 
 img {
   border-radius: 4%;
-  border: 3px solid;
+  border: 5px solid;
   border-color: purple;
+  transition: border-color 2s ease;
 }
 
-footer {
-  background-color: tan;
+img:hover {
+  border-color:red;
 }
